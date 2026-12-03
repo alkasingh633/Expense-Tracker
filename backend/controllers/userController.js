@@ -32,6 +32,15 @@ export async function registerUser(req, res){
             });
         }
 
-        const hased = await bcrypt
+        const hased = await bcrypt.hash(password, 10);
+        const user = await User.create({name, email, password: hashed});
+        const token = createToken(user._id);
+    }
+
+    catch (error){
+        return res.status(500).json({
+                succes: false,
+                message: "Server Error"
+            });
     }
 }
