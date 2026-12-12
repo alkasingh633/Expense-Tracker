@@ -36,7 +36,7 @@ Backend (`backend/.env.example`):
 
 Frontend (`frontend/.env.example`):
 
-- `VITE_API_URL`: API base URL, including `/api`.
+- `API_URL`: API base URL, including `/api`.
 
 ## Scripts
 

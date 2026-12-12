@@ -2,7 +2,7 @@ import axios, { type AxiosError } from "axios";
 import { toast } from "sonner";
 
 export const API = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api",
+  baseURL: import.meta.env.API_URL || "http://localhost:5000/api",
   withCredentials: true,
   headers: { "Content-Type": "application/json" },
 });
