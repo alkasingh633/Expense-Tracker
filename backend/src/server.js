@@ -11,7 +11,7 @@ const envSchema = z.object({
   MONGO_URI: z.string().min(1),
   JWT_SECRET: z.string().min(1),
   JWT_EXPIRES_IN: z.string().default("7d"),
-  CLIENT_URL: z.string().url().default("http://localhost:5173"),
+  CLIENT_URL: z.string().url().default(process.env.CLIENT_URL),
 });
 
 const parsed = envSchema.safeParse(process.env);
