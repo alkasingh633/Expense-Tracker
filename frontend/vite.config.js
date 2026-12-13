@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 const currentDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
+  envPrefix: ["VITE_", "API_URL"],
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
